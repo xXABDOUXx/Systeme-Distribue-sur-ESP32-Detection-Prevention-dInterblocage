@@ -674,8 +674,6 @@ Activé par Boot sur N1. N2 et N3 entrent automatiquement en AUTO dès qu'ils re
 
 ## 11. Contributeurs
 
-| Nom | Rôle |
-|---|---|
 | [Khelfane Mohammed Abderrahmane](https://github.com/xXABDOUXx) |
 | [Ghiat Ahmed](https://github.com/dampax) | 
 
